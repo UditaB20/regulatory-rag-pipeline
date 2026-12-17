@@ -1,0 +1,103 @@
+[
+  {
+    "id": "SUP_1",
+    "question": "What is the minimum cooling-off period a Regulated Entity must provide to a borrower to exit a digital loan without penalty?",
+    "rule_change": "2022 Circular required >=3 days for loans >=7 days tenor and >=1 day for <7 days; 2025 Directions simplified this to not less than 1 day.",
+    "naive_rag": {
+      "top_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2022",
+        "RBI_KFS_2024",
+        "RBI_DL_2022",
+        "RBI_DL_2022"
+      ],
+      "cited_chunks": [
+        "RBI_DL_2025_S011"
+      ],
+      "answer": "Regulated Entities must provide a cooling-off period determined by their Board, subject to a minimum period of not less than one day [RBI_DL_2025_S011]. During this period, borrowers have the option to exit the digital loan without penalty by paying the principal and the proportionate APR [RBI_DL_2025_S011]."
+    },
+    "version_aware_rag": {
+      "top_docs": [
+        "RBI_DL_2025",
+        "RBI_KFS_2024",
+        "RBI_PA_2025",
+        "RBI_KFS_2024",
+        "RBI_PPI_2021"
+      ],
+      "cited_chunks": [
+        "RBI_DL_2025_S011"
+      ],
+      "advisories": [
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025."
+      ],
+      "answer": "A Regulated Entity must provide a cooling-off period determined by its Board in its loan policy, subject to the period being not less than one day [RBI_DL_2025_S011]. During this period, the borrower has the explicit option to exit the digital loan by paying the principal and the proportionate APR without any penalty [RBI_DL_2025_S011]."
+    }
+  },
+  {
+    "id": "SUP_2",
+    "question": "Under current RBI digital lending rules, what is the maximum Default Loss Guarantee (DLG) cap and which circular governs it?",
+    "rule_change": "Jun 2023 DLG Guidelines were repealed and consolidated into Chapter VI (Section 23) of the May 2025 Digital Lending Directions (5% cap retained under the new Direction).",
+    "naive_rag": {
+      "top_docs": [
+        "RBI_DLG_2023",
+        "RBI_DLG_2023",
+        "RBI_DLG_2023",
+        "RBI_DL_2025",
+        "RBI_DLG_2023"
+      ],
+      "cited_chunks": [],
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus."
+    },
+    "version_aware_rag": {
+      "top_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025"
+      ],
+      "cited_chunks": [
+        "RBI_DL_2025_S026",
+        "RBI_DL_2025_S005"
+      ],
+      "advisories": [
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025."
+      ],
+      "answer": "Under current RBI digital lending rules, the total amount of DLG cover on any outstanding portfolio must not exceed five per cent of the total amount disbursed out of that loan portfolio at any given time [RBI_DL_2025_S026]. This is governed by the Reserve Bank of India (Digital Lending) Directions, 2025 [RBI_DL_2025_S005]."
+    }
+  },
+  {
+    "id": "SUP_3",
+    "question": "What did the repealed 2022 RBI Guidelines on Digital Lending require for the cooling-off period?",
+    "rule_change": "Explicit historical query: version-aware router detects 'repealed 2022' and allows retrieving RBI_DL_2022 while clearly marking it SUPERSEDED.",
+    "naive_rag": {
+      "top_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2022",
+        "RBI_KFS_2024",
+        "RBI_DL_2022",
+        "RBI_DLG_2023"
+      ],
+      "cited_chunks": [
+        "RBI_DL_2022_S009"
+      ],
+      "answer": "The repealed 2022 RBI Guidelines on Digital Lending required that borrowers be given an explicit option to exit a digital loan without penalty during the cooling-off period by paying the principal and the proportionate APR [RBI_DL_2022_S009]. The duration of this period was determined by the Board of the Regulated Entity, subject to a minimum of not less than three days for loans with a tenor of seven days or more, and one day for loans with a tenor of less than seven days [RBI_DL_2022_S009]."
+    },
+    "version_aware_rag": {
+      "top_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2022",
+        "RBI_KFS_2024",
+        "RBI_DL_2022",
+        "RBI_DLG_2023"
+      ],
+      "cited_chunks": [
+        "RBI_DL_2022_S009"
+      ],
+      "advisories": [],
+      "answer": "The repealed 2022 RBI Guidelines on Digital Lending required that borrowers be given an explicit option to exit a digital loan without penalty by paying the principal and the proportionate annual percentage rate (APR) during a cooling-off period determined by the Board of the Regulated Entity (RE) [RBI_DL_2022_S009]. This cooling-off period was required to be not less than three days for loans with a tenor of seven days or more, and not less than one day for loans with a tenor of less than seven days [RBI_DL_2022_"
+    }
+  }
+]

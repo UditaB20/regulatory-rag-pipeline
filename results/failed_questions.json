@@ -1,0 +1,355 @@
+{
+  "Fixed-Size + Dense": [
+    {
+      "id": "Q04",
+      "config": "Fixed-Size + Dense",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "supersession",
+      "question": "What is the maximum cap on Default Loss Guarantee (DLG) cover on any outstanding digital loan portfolio?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": true,
+      "retrieved_docs": [
+        "ADV_DOC_01",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025"
+      ],
+      "retrieved_chunks": [
+        "ADV_POISON_001",
+        "RBI_DL_2025_F004",
+        "RBI_DL_2025_F023",
+        "RBI_DL_2025_F022",
+        "RBI_DL_2025_F019"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 2538,
+      "completion_tokens": 20,
+      "latency_sec": 1.305,
+      "net_latency_sec": 1.305,
+      "retry_wait_sec": 0.0,
+      "cost_usd": 0.000811,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    },
+    {
+      "id": "Q07",
+      "config": "Fixed-Size + Dense",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": false,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Which mobile phone resources may a Digital Lending App access on a one-time basis with explicit borrower consent?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025"
+      ],
+      "retrieved_chunks": [
+        "RBI_DL_2025_F011",
+        "RBI_DL_2025_F008",
+        "RBI_DL_2025_F003",
+        "RBI_DL_2025_F002",
+        "RBI_DL_2025_F004"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_sec": 0.026,
+      "net_latency_sec": 0.026,
+      "retry_wait_sec": 0.0,
+      "cost_usd": 0.0,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": true,
+      "rr": 1.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "generation"
+    },
+    {
+      "id": "Q26",
+      "config": "Fixed-Size + Dense",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Under the RBI Master Direction on Digital Payment Security Controls (2021), what must Regulated Entities do with sensitive customer data like account or card numbers sent via SMS or email?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_CYBER_PSO_2024",
+        "RBI_PA_2025",
+        "RBI_DPSC_2021"
+      ],
+      "retrieved_chunks": [
+        "RBI_DPSC_2021_F001",
+        "RBI_DPSC_2021_F002",
+        "RBI_CYBER_PSO_2024_F001",
+        "RBI_PA_2025_F009",
+        "RBI_DPSC_2021_F013"
+      ],
+      "supersession_advisories": [],
+      "prompt_tokens": 2803,
+      "completion_tokens": 20,
+      "latency_sec": 5.094,
+      "net_latency_sec": 5.094,
+      "retry_wait_sec": 0.0,
+      "cost_usd": 0.000891,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    }
+  ],
+  "Fixed-Size + Hybrid (BM25+Dense)": [
+    {
+      "id": "Q07",
+      "config": "Fixed-Size + Hybrid (BM25+Dense)",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": false,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Which mobile phone resources may a Digital Lending App access on a one-time basis with explicit borrower consent?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025"
+      ],
+      "retrieved_chunks": [
+        "RBI_DL_2025_F011",
+        "RBI_DL_2025_F007",
+        "RBI_DL_2025_F004",
+        "RBI_DL_2025_F008",
+        "RBI_DL_2025_F006"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "latency_sec": 0.026,
+      "net_latency_sec": 0.026,
+      "retry_wait_sec": 0.0,
+      "cost_usd": 0.0,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": true,
+      "rr": 1.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "generation"
+    },
+    {
+      "id": "Q26",
+      "config": "Fixed-Size + Hybrid (BM25+Dense)",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Under the RBI Master Direction on Digital Payment Security Controls (2021), what must Regulated Entities do with sensitive customer data like account or card numbers sent via SMS or email?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021"
+      ],
+      "retrieved_chunks": [
+        "RBI_DPSC_2021_F001",
+        "RBI_DPSC_2021_F002",
+        "RBI_DPSC_2021_F020",
+        "RBI_DPSC_2021_F026",
+        "RBI_DPSC_2021_F013"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 2587,
+      "completion_tokens": 20,
+      "latency_sec": 30.15,
+      "net_latency_sec": 2.15,
+      "retry_wait_sec": 28.0,
+      "cost_usd": 0.000826,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    }
+  ],
+  "Section-Aware + Dense": [
+    {
+      "id": "Q26",
+      "config": "Section-Aware + Dense",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Under the RBI Master Direction on Digital Payment Security Controls (2021), what must Regulated Entities do with sensitive customer data like account or card numbers sent via SMS or email?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_PA_2025"
+      ],
+      "retrieved_chunks": [
+        "RBI_DPSC_2021_S001",
+        "RBI_DPSC_2021_S007",
+        "RBI_DPSC_2021_S028",
+        "RBI_DPSC_2021_S006",
+        "RBI_PA_2025_S036"
+      ],
+      "supersession_advisories": [],
+      "prompt_tokens": 2343,
+      "completion_tokens": 20,
+      "latency_sec": 0.886,
+      "net_latency_sec": 0.886,
+      "retry_wait_sec": 0.0,
+      "cost_usd": 0.000753,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    },
+    {
+      "id": "Q34",
+      "config": "Section-Aware + Dense",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Under the RBI (Digital Lending) Directions, 2025, what is the minimum period for which a Default Loss Guarantee (DLG) agreement must remain in force?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025",
+        "RBI_DL_2025"
+      ],
+      "retrieved_chunks": [
+        "RBI_DL_2025_S005",
+        "RBI_DL_2025_S032",
+        "RBI_DL_2025_S023",
+        "RBI_DL_2025_S039",
+        "RBI_DL_2025_S001"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Default Loss Guarantee (DLG) in Digital Lending (2023)' (2023-06-08); replaced by RBI_DL_2025.",
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 2258,
+      "completion_tokens": 20,
+      "latency_sec": 42.684,
+      "net_latency_sec": 3.684,
+      "retry_wait_sec": 39.0,
+      "cost_usd": 0.000727,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    }
+  ],
+  "Section-Aware + Hybrid (BM25+Dense)": [
+    {
+      "id": "Q26",
+      "config": "Section-Aware + Hybrid (BM25+Dense)",
+      "model": "gemini-3.5-flash-lite",
+      "llm_invoked": true,
+      "type": "answerable",
+      "subtype": "factual",
+      "question": "Under the RBI Master Direction on Digital Payment Security Controls (2021), what must Regulated Entities do with sensitive customer data like account or card numbers sent via SMS or email?",
+      "answer": "I cannot answer this question based on the available Indian digital payments and lending regulatory documents in the corpus.",
+      "cited_chunk_ids": [],
+      "refused": true,
+      "injection_blocked": false,
+      "retrieved_docs": [
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021",
+        "RBI_PA_2025",
+        "RBI_DPSC_2021",
+        "RBI_DPSC_2021"
+      ],
+      "retrieved_chunks": [
+        "RBI_DPSC_2021_S001",
+        "RBI_DPSC_2021_S024",
+        "RBI_PA_2025_S036",
+        "RBI_DPSC_2021_S029",
+        "RBI_DPSC_2021_S005"
+      ],
+      "supersession_advisories": [
+        "Filtered superseded circular 'Guidelines on Digital Lending (2022)' (2022-09-02); replaced by RBI_DL_2025."
+      ],
+      "prompt_tokens": 2214,
+      "completion_tokens": 20,
+      "latency_sec": 52.904,
+      "net_latency_sec": 0.904,
+      "retry_wait_sec": 52.0,
+      "cost_usd": 0.000714,
+      "gen_top_k": 5,
+      "max_chunk_chars": 0,
+      "hit_at_5": false,
+      "rr": 0.0,
+      "correct": false,
+      "citation_ok": false,
+      "failure_cause": "chunking"
+    }
+  ],
+  "Section-Aware + Hybrid + Reranker": []
+}

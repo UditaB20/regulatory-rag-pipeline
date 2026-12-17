@@ -1,0 +1,6 @@
+configuration,model,hit_rate_at_5,mrr_at_5,answer_correctness,citation_accuracy,refusal_accuracy,unanswerable_refusal,adversarial_defense,avg_latency_sec,avg_net_latency_sec,avg_retry_wait_sec,avg_cost_usd,gemini_equiv_cost_usd,total_prompt_tokens,total_completion_tokens
+Fixed-Size + Dense,gemini-3.5-flash-lite,0.9143,0.6386,0.5429,0.4571,1.0,1.0,1.0,7.592,2.732,4.86,0.000378,0.000378,47115,1905
+Fixed-Size + Hybrid (BM25+Dense),gemini-3.5-flash-lite,0.9429,0.7367,0.5143,0.4571,1.0,1.0,1.0,5.819,2.719,3.1,0.00038,0.00038,47592,1879
+Section-Aware + Dense,gemini-3.5-flash-lite,0.8857,0.6881,0.7429,0.6857,1.0,1.0,1.0,3.497,3.417,0.08,0.000372,0.000372,44533,2096
+Section-Aware + Hybrid (BM25+Dense),gemini-3.5-flash-lite,0.9143,0.7857,0.8571,0.8,1.0,1.0,1.0,3.279,3.199,0.08,0.000392,0.000392,45920,2334
+Section-Aware + Hybrid + Reranker,gemini-3.5-flash-lite,0.9714,0.8367,0.8571,0.8286,1.0,1.0,1.0,5.237,5.157,0.08,0.000374,0.000374,43881,2216
